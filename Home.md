@@ -1,6 +1,6 @@
 
 
-##GIT COLLABORATION PROCESS
+##GIT COLLABORATION PROCESS##
 
 -Commit and push your work on [your branch]
 -Right-click on your remote in the left sidebar, select "Fetch"
